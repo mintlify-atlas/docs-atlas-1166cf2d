@@ -1,0 +1,116 @@
+{
+  "projectType": "general",
+  "projectName": "Discord Bot",
+  "projectDescription": "A feature-rich Discord bot with music playback, Minecraft server management, AI chat, and gaming utilities.",
+  "theme": "almond",
+  "primaryColor": "#5865F2",
+  "lightColor": "#7289DA",
+  "darkColor": "#4752C4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment",
+              "configuration/discord-setup",
+              "configuration/azure-setup",
+              "configuration/lavalink-setup"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/music",
+              "features/minecraft",
+              "features/ai-chat",
+              "features/guild-management",
+              "features/lostark"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/production"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Commands",
+        "groups": [
+          {
+            "group": "Command Reference",
+            "pages": [
+              "commands/overview",
+              "commands/music-commands",
+              "commands/minecraft-commands",
+              "commands/ai-commands",
+              "commands/guild-commands",
+              "commands/lostark-commands",
+              "commands/utility-commands"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/commands",
+              "development/events",
+              "development/handlers"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/adding-commands"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Music playback with queue management using Lavalink",
+    "Azure VM control for Minecraft server management",
+    "AI-powered chat using Grok API",
+    "Lost Ark character and roster lookup",
+    "Guild role management",
+    "Button-based interactive components",
+    "Docker containerization support",
+    "TypeScript implementation with slash commands"
+  ],
+  "publicApiSurface": [
+    "/play - Play music from YouTube",
+    "/pause - Pause current track",
+    "/skip - Skip to next track",
+    "/queue - Display music queue",
+    "/shuffle - Shuffle queue",
+    "/disconnect - Disconnect bot from voice",
+    "/start - Start Minecraft server",
+    "/stop - Stop Minecraft server",
+    "/ai - Chat with AI assistant",
+    "/character - Look up Lost Ark character",
+    "/roster - View Lost Ark roster",
+    "/addrole - Add role to member",
+    "/ping - Check bot latency",
+    "/say - Make bot send a message"
+  ]
+}
